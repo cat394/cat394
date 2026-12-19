@@ -1,14 +1,6 @@
 ## あいさつ
 
-こんにちは、たまに開発を行っている、そこらの者です。プログラミング言語は、TypeScript しか知りません。(VBAも最近ちょっとやってます)
-
-私が Webアプリを開発するのに好んで使うのは、[**SvelteKit**](https://github.com/sveltejs/kit) です。
-
-Web コンポーネントの支持者で、[**Lit**](https://github.com/lit/lit) を好みます。
-
-JavaScript および TypeScript コミュニティを主に支援していて、最終的にこの世の中で使われるスクリプト言語は **TypeScript** になることを期待しています。
-
-[Svelte](https://github.com/sveltejs/svelte)、[Web Awesome](https://github.com/shoelace-style/webawesome)、[TanStack](https://github.com/tanstack) の3つのプロジェクトは 将来 Web にとって必要不可欠となるでしょう！
+プログラミング、ちょっと分かる。
 
 ## 開発したものたち
 
@@ -21,8 +13,6 @@ JavaScript および TypeScript コミュニティを主に支援していて、
 - [取手の美容室 Vell mo](https://vellmo.netlify.app/)
 
 行きつけの美容室のウェブサイトを開発しました。初めの頃は、React Router を使用した React アプリとして開発していて、ルーターとしては、当時の自分は未熟で、コードの保守性のなさ、SEO対策のなさに不満を抱いていました。そこで、『様々な開発を経て得た、すべての反省を活かしたい！』として、デザインはほとんどそのままに、ゼロから1週間ほどで開発し直しました。
-
-使い勝手が悪い面もありますが、Web標準であり、あらゆる場所で使えることがとっても魅力的です。
 
 ### コンポーネント：
 
