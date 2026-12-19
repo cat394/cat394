@@ -50,10 +50,5 @@ JavaScript および TypeScript コミュニティを主に支援していて、
   
   簡単なAPIと、便利なオプションを提供しています。たった一つの関数で準備 OK！画像のパスでもサイトのリンクでもなんでも型安全にできます！
 
-### バックエンド：
-
-- [Kokomi shopping server](https://github.com/cat394/kokomi-shopping-server)
-
-  基本的なショッピングアプリの API サーバーです。Firebase Authentication によるユーザー認証、Firestore によるデータ保存、Stripe による決済処理、Cloudinary を使用した画像保存など、実際のサービスを利用したものになります。各エンドポイントのテストもしっかり行われており、RBAC による権限管理もテストされています。
 
 
